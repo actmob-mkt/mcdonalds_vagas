@@ -29,11 +29,11 @@ const CONFIG = {
 // Ícones: nomes da biblioteca Phosphor (phosphoricons.com)
 const BENEFICIOS = [
   { icon: 'ph-rocket-launch', titulo: 'Primeiro emprego', texto: 'Carteira assinada sem exigir experiência. Muita gente começa a carreira aqui.' },
-  { icon: 'ph-chart-line-up', titulo: 'Plano de carreira', texto: 'Trilha clara de atendente a treinador, gerente de turno e gerente de loja.' },
-  { icon: 'ph-graduation-cap', titulo: 'Treinamento', texto: 'Você aprende na prática com treinadores e cursos da Universidade do Hambúrguer.' },
-  { icon: 'ph-calendar-check', titulo: 'Flexibilidade', texto: 'Turnos que conversam com a escola ou a faculdade. Escala combinada com a loja.' },
+  { icon: 'ph-chart-line-up', titulo: 'Plano de carreira', texto: 'Trilha clara de atendente a treinador ou embaixador , coordenador de segmento, gerente de turno e gerente de restaurante.' },
+  { icon: 'ph-graduation-cap', titulo: 'Treinamento', texto: 'Você aprende na prática com o treinadores e realiza os cursos através de uma plataforma online.' },
+  { icon: 'ph-calendar-check', titulo: 'Flexibilidade', texto: 'Turnos que conversam com a escola ou a faculdade com Escala 5x2 e escala com 2 domingos mensais.' },
   { icon: 'ph-bus', titulo: 'Vale-transporte', texto: 'Ida e volta do trabalho garantidas, conforme a legislação.' },
-  { icon: 'ph-hamburger', titulo: 'Refeição', texto: 'Refeição no turno de trabalho, sem custo para você.' },
+  { icon: 'ph-hamburger', titulo: 'Benefícios', texto: 'Bônus destaque do mês, Refeição no local, Total Pass, Seguro de vida e Cartão de benefícios Ifood.' },
   { icon: 'ph-t-shirt', titulo: 'Uniforme', texto: 'Uniforme completo fornecido pela loja desde o primeiro dia.' },
   { icon: 'ph-heartbeat', titulo: 'Assistência médica', texto: 'Plano de saúde para colaboradores CLT após o período de experiência.' }
 ];

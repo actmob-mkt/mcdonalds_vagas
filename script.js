@@ -96,10 +96,10 @@ const FAQ = [
   { pergunta: 'Qual a idade mínima para trabalhar no McDonald’s?', resposta: 'A partir de 14 anos pelo programa Jovem Aprendiz, para quem está estudando. Para vagas CLT de atendimento e cozinha, a partir de 16 anos, e 18 anos para turnos noturnos.' },
   { pergunta: 'Preciso ter experiência?', resposta: 'Não. Para atendimento, cozinha, McCafé, McDelivery e Jovem Aprendiz você aprende tudo no treinamento. Liderança pede experiência prévia.' },
   { pergunta: 'Posso trabalhar e estudar?', resposta: 'Sim. A escala é combinada com a loja para respeitar seus horários de aula. Combine seus horários na entrevista.' },
-  { pergunta: 'Posso escolher em qual loja vou trabalhar?', resposta: 'Você escolhe a região onde quer trabalhar. O RH prioriza a loja mais próxima da sua casa.' },
+  { pergunta: 'Posso escolher em qual loja vou trabalhar?', resposta: 'O RH prioriza o restaurante mais próximo da sua casa, de acordo com as vagas disponíveis no momento.' },
   { pergunta: 'Quando vou ser chamado?', resposta: 'Seu currículo fica no banco de talentos da região escolhida. Quando abrir uma oportunidade com o seu perfil, o RH chama você pelo WhatsApp informado.' },
   { pergunta: 'Preciso anexar o arquivo do currículo?', resposta: 'Não é obrigatório. Se tiver, pode anexar em PDF ou Word. Os dados do formulário já valem como seu cadastro.' },
-  { pergunta: 'Posso me cadastrar nas duas regiões?', resposta: 'Sim. Faça um cadastro para cada região onde você teria interesse em trabalhar.' },
+  { pergunta: 'Posso me cadastrar nas duas regiões?', resposta: 'Não é necessário, o seu cadastro é único e fica visível para todas as regiões.' },
   { pergunta: 'O processo seletivo tem algum custo?', resposta: 'Nenhum. O McDonald’s nunca cobra taxas, cursos ou exames para contratar. Se alguém pedir pagamento, é golpe: avise o RH.' },
   { pergunta: 'Como meus dados são usados?', resposta: 'Seus dados são usados só para o banco de talentos e processos seletivos, conforme a LGPD. Você pode pedir acesso, correção ou exclusão pelo e-mail de privacidade no rodapé.' }
 ];

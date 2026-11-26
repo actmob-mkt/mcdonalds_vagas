@@ -14,7 +14,7 @@ const CONFIG = {
   endpoint: '',
   operador: 'Nome do Franqueado Ltda.',            // TROCAR
   empresaSchema: 'McDonald’s Alto Tietê',
-  rhEmail: 'rh.altotiete@seudominio.com.br',       // TROCAR
+  rhEmail: 'rh.mcdrcp.com.br',       // TROCAR
   rhWhats: '(11) 94782-3150',                       // TROCAR
   rhHorario: 'Segunda a sexta, das 9h às 17h',
   dpoEmail: 'privacidade@seudominio.com.br',        // TROCAR (encarregado LGPD)
